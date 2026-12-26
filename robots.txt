@@ -1,4 +1,4 @@
-﻿# MEMA BORHAM — static portfolio (11 pages)
+﻿# MEMA BORHAM — static portfolio (13 pages)
 # PLACEHOLDER DOMAIN: replace https://mariamborham11-oss.github.io/mema-borham-portfolio/ with the real domain below and in sitemap.xml / all HTML metadata.
 
 User-agent: *
