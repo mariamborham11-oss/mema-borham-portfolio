@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Mema Borham, multidisciplinary creative — social preview card">
+  <!-- Local social-preview artwork. Typographic only: no invented logo, no external fonts or requests.
+       Palette sampled from the verified Behance banner; NOT an official brand guide. -->
+  <rect width="1200" height="630" fill="#000000"/>
+  <rect x="0" y="0" width="1200" height="630" fill="url(#glow)" opacity="0.9"/>
+  <defs>
+    <radialGradient id="glow" cx="88%" cy="12%" r="80%">
+      <stop offset="0" stop-color="#00A0E0" stop-opacity="0.35"/>
+      <stop offset="0.55" stop-color="#002040" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g stroke="#00C0FF" stroke-opacity="0.16" stroke-width="1">
+    <path d="M80 0V630M240 0V630M400 0V630M560 0V630M720 0V630M880 0V630M1040 0V630"/>
+    <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200"/>
+  </g>
+  <circle cx="1050" cy="120" r="170" fill="none" stroke="#FF0090" stroke-width="2" stroke-opacity="0.7"/>
+  <circle cx="1050" cy="120" r="110" fill="none" stroke="#00C0FF" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="80" y="120" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="10" fill="#00C0FF">GRAPHIC DESIGN / ART DIRECTION / CREATIVE PRODUCTION</text>
+  <text x="72" y="350" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="182" font-weight="900" letter-spacing="-9" fill="#FFFFFF">MEMA</text>
+  <text x="72" y="510" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="182" font-weight="900" letter-spacing="-9" fill="#FFFFFF">BORHAM<tspan fill="#00C0FF">.</tspan></text>
+  <text x="82" y="578" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="2" fill="#9FB6C7">Visual thinker turning ideas into direction.</text>
+  <g transform="translate(950 330) rotate(-8)" font-family="Consolas, monospace" font-size="20" letter-spacing="4" fill="#00C0FF">
+    <text x="0" y="0">G-DESIGNER</text>
+    <text x="0" y="34">FUTURE DIRECTOR</text>
+    <text x="0" y="68" fill="#FF0090">GD MARIAM BORHAM</text>
+  </g>
+  <rect x="0" y="500" width="14" height="130" fill="#FF0090"/>
+</svg>
